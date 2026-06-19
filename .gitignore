@@ -1,0 +1,25 @@
+# 忽略虛擬環境與 Conda 環境
+venv/
+.conda/
+.env
+
+# 忽略所有音訊資料集（最核心防禦）
+*.wav
+*.mp3
+*.flac
+final_dataset/
+denoiser-main/denoiser-main/data/
+
+# 忽略模型訓練權重與暫存檔（大檔案絕對不能上傳）
+*.pt
+*.pth
+*.tar
+checkpoint/
+*/checkpoint/
+
+# 忽略 Python 編譯暫存與 IDE 設定
+__pycache__/
+*.pyc
+.vscode/
+.idea/
+.DS_Store
